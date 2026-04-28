@@ -1,0 +1,33 @@
+{
+  "name": "aerieswap-monorepo",
+  "description": "Portfolio DEX monorepo for AerieSwap, a PancakeSwap-inspired AMM with Solidity contracts, routing packages, and a web trading interface.",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "turbo build",
+    "check": "pnpm lint && pnpm type-check && pnpm test",
+    "commitlint": "commitlint --edit",
+    "dev": "turbo dev",
+    "lint": "turbo lint",
+    "prepare": "husky",
+    "type-check": "turbo type-check",
+    "test": "turbo test"
+  },
+  "keywords": [],
+  "author": "rafoaguirre <https://github.com/rafoaguirre>",
+  "packageManager": "pnpm@10.24.0",
+  "devDependencies": {
+    "@commitlint/cli": "^20.5.2",
+    "@commitlint/config-conventional": "^20.5.0",
+    "@typescript-eslint/eslint-plugin": "^8.59.1",
+    "@typescript-eslint/parser": "^8.59.1",
+    "eslint": "^10.2.1",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.5",
+    "husky": "^9.1.7",
+    "prettier": "^3.8.3",
+    "turbo": "^2.9.6",
+    "typescript": "^6.0.3"
+  }
+}

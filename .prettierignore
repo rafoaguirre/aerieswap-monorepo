@@ -1,0 +1,25 @@
+# Dependencies
+node_modules
+pnpm-lock.yaml
+
+# Build outputs
+dist
+build
+.next
+.turbo
+
+# Foundry (Solidity)
+contracts/evm/out
+contracts/evm/cache
+contracts/evm/lib
+contracts/evm/broadcast
+
+# Rust
+target
+
+# Coverage
+coverage
+
+# Misc
+.DS_Store
+*.log
