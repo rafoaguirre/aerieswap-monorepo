@@ -4,7 +4,10 @@
   "private": true,
   "license": "GPL-2.0-or-later",
   "scripts": {
+    "install": "forge install",
+    "add": "forge install --",
     "build": "forge build",
+    "test:online": "forge test",
     "test": "forge test --offline",
     "lint": "forge fmt --check",
     "fmt": "forge fmt"

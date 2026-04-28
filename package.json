@@ -5,6 +5,7 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
+    "add-pkg": "turbo run add",
     "build": "turbo build",
     "check": "pnpm lint && pnpm type-check && pnpm test",
     "commitlint": "commitlint --edit",

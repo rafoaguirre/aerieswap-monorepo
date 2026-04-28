@@ -4,6 +4,9 @@
     "dependencies": {
       "cache": false
     },
+    "add": {
+      "cache": false
+    },
     "build": {
       "dependsOn": ["^build"],
       "outputs": ["dist/**", "build/**", ".next/**", "out/**"],
