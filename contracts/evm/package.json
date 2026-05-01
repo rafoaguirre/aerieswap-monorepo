@@ -10,6 +10,8 @@
     "test:online": "forge test",
     "test": "forge test --offline",
     "lint": "forge fmt --check",
+    "format": "forge fmt src/ && forge fmt test/",
+    "format-check": "forge fmt --check",
     "fmt": "forge fmt"
   }
 }

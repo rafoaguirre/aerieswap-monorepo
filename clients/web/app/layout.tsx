@@ -1,9 +1,9 @@
-import type { Metadata } from "next";
-import "./globals.css";
+import type { Metadata } from 'next';
+import './globals.css';
 
 export const metadata: Metadata = {
-  title: "AerieSwap",
-  description: "Portfolio decentralized exchange inspired by PancakeSwap.",
+  title: 'AerieSwap',
+  description: 'Portfolio decentralized exchange inspired by PancakeSwap.',
 };
 
 export default function RootLayout({

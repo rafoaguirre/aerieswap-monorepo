@@ -13,11 +13,13 @@
     "lint": "turbo lint",
     "prepare": "husky",
     "type-check": "turbo type-check",
-    "test": "turbo test"
+    "test": "turbo test",
+    "format": "turbo format",
+    "format-check": "turbo format-check"
   },
   "keywords": [],
   "author": "rafoaguirre <https://github.com/rafoaguirre>",
-  "packageManager": "pnpm@10.24.0",
+  "packageManager": "pnpm@10.33.2",
   "devDependencies": {
     "@commitlint/cli": "^20.5.2",
     "@commitlint/config-conventional": "^20.5.0",

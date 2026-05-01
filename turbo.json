@@ -44,6 +44,14 @@
       "dependsOn": ["^build"],
       "persistent": true,
       "cache": false
+    },
+    "format": {
+      "persistent": false,
+      "cache": false
+    },
+    "format-check": {
+      "persistent": false,
+      "cache": false
     }
   }
 }
