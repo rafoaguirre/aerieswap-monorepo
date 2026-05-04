@@ -70,12 +70,8 @@ lib/       Foundry dependencies
 
 See [ARCHITECTURE.md](./ARCHITECTURE.md) for the current accounting-layer model, token assumptions, transient lock mechanics, and planned AMM/hook/periphery/farms layers.
 
-## Deploy
+## Deployment Note
 
-Example deployment command:
+No canonical deployment script is published yet for the current accounting-layer contracts.
 
-```shell
-forge script script/Counter.s.sol:CounterScript --rpc-url <your_rpc_url> --private-key <your_private_key>
-```
-
-Do not use real funds or production private keys with these contracts. AerieSwap is currently a learning and portfolio project.
+Do not use real funds or production private keys with these contracts. AerieSwap EVM core is still a learning and portfolio implementation and has not undergone a third-party audit.
