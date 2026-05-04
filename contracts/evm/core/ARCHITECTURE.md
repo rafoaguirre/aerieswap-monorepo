@@ -270,7 +270,6 @@ Before production:
 - Expand malicious token and malicious callback tests.
 - Add cross-contract integration tests once pool managers exist.
 - Decide whether `VaultToken` should claim full ERC6909 interface support or remain ERC6909-inspired.
-- Remove scaffold contracts such as `Counter`.
 - Run third-party audit and dedicated economic review.
 
 ## Open Design Decisions
