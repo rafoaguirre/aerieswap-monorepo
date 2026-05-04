@@ -66,6 +66,10 @@ script/    Deployment and interaction scripts
 lib/       Foundry dependencies
 ```
 
+## Architecture
+
+See [ARCHITECTURE.md](./ARCHITECTURE.md) for the current accounting-layer model, token assumptions, transient lock mechanics, and planned AMM/hook/periphery/farms layers.
+
 ## Deploy
 
 Example deployment command:
