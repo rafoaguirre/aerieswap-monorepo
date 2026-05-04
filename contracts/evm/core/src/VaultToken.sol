@@ -67,7 +67,8 @@ abstract contract VaultToken is IVaultToken {
     }
 
     function supportsInterface(bytes4 interfaceId) public view virtual returns (bool) {
-        return interfaceId == 0x01ffc9a7; // ERC165 Interface ID for ERC165
+        return interfaceId == 0x01ffc9a7 // ERC165 interface ID
+            || interfaceId == 0x0f632fb3; // ERC6909 interface ID
     }
 
     function _mint(address receiver, Currency currency, uint256 amount) internal virtual {

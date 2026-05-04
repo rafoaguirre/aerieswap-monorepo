@@ -11,7 +11,7 @@ library CustomRevert {
     error WrappedError(address target, bytes4 selector, bytes reason, bytes details);
 
     /// @notice bubble up a revert from a call to a target contract, wrapping it in an ERC-7751 error
-    /// @dev this method can be vulnerable to revert data bombs
+    /// @dev Revert data is capped at MAX_REVERT_REASON_SIZE to limit revert data bomb risk.
     /// @param revertingContract the address of the contract that reverted
     /// @param revertingFunctionSelector the function selector of the function that reverted
     /// @param additionalContext additional context to include in the revert error
